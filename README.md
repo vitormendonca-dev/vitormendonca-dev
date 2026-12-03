@@ -23,8 +23,13 @@ I am Vitor, currently studying Systems Development Technician and planning to pu
 ### 🛠 &nbsp;Technologies I Use
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![SQLite](https://img.shields.io/badge/Sqlite3-003B57?style=for-the-badge&logo=sqlite&logoColor=003B57)
 ![Luau](https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=LuauColor=003B5)
+
+### Databases and Data Manipulation
+![SQLite](https://img.shields.io/badge/Sqlite3-003B57?style=for-the-badge&logo=sqlite&logoColor=003B57)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=4479A1)
+![PostGreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=PostgreSQL&logoColor=4169E1)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=JSON&logoColor=000000)
 
 #### 🔧 Tools
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
