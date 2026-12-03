@@ -31,7 +31,7 @@ I am Vitor, currently studying Systems Development Technician and planning to pu
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&nbsp;
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
-#### Franeworks
+#### Frameworks
 ![Django](https://img.shields.io/badge/Django-%092E20.svg?style=for-the-badge&logo=Django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-%3BABC3.svg?style=for-the-badge&logo=Flask&logoColor=white)
 ![SpringBoot](https://img.shields.io/badge/springboot-%6DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
